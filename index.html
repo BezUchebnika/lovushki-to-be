@@ -1,0 +1,482 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Действие или состояние</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Список BezUchebnika: фразы, где чаще всего ошибаются с am, is, are. Список, карточки и тест.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@700;800;900&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Тема: тёмная по выбору, как конспект. Layout: этажи на всю ширину. Шапка и список тёмные, карточки на светлом этаже, тест снова тёмный, финал голубой */
+:root{
+  --bg:#111111; --surface:#1A1B1E; --surface-2:#232529; --line:#34373D;
+  --fg:#F2F0EC; --muted:#9A978F; --accent:#85B7EB; --accent-ink:#0D1824;
+  --ok:#9FD3AA; --bad:#EBA79C; --btn-bg:#85B7EB; --btn-fg:#0D1824;
+  --display:'Fira Sans Extra Condensed','Arial Narrow',Arial,sans-serif;
+  --body:'Golos Text',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:#111111}
+.in{max-width:720px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.d{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:1;letter-spacing:.005em}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+.en{font-weight:600}
+.ru{color:var(--muted)}
+.hl{color:var(--accent)}
+button{font:inherit}
+
+/* этажи */
+.floor{background:var(--bg);color:var(--fg);padding-block:64px 72px;scroll-margin-top:60px}
+.floor .in{display:grid;gap:24px}
+.floor .in>*{min-width:0}
+.light{--bg:#ECE9E2;--surface:#FFFFFF;--surface-2:#E0DCD3;--line:#C9C4B8;--fg:#141414;--muted:#6A675F;--accent:#2F6EAD;--accent-ink:#FFFFFF;--ok:#2E7D47;--bad:#B24A3A;--btn-bg:#141414;--btn-fg:#F2F0EC;color-scheme:light}
+.fhead{display:grid;gap:10px}
+.fhead h2{font-size:clamp(44px,11vw,72px)}
+.fhead p{font-size:17px;color:var(--muted);max-width:32em}
+
+/* шапка */
+.top{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap;padding-top:28px}
+.toplink{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.toplink:hover,.toplink:focus-visible{color:var(--accent);border-color:var(--accent);outline:none}
+.hero{padding-block:32px 36px;display:grid;gap:22px}
+.hero>*{min-width:0}
+.hero h1{font-size:clamp(52px,14vw,124px)}
+.hero h1 .hl{display:block}
+.lead{font-size:19px;max-width:30em}
+.rule{background:var(--surface);padding:20px 18px;display:grid;gap:12px}
+.rule .line{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,7vw,36px);line-height:1.05}
+.rule .arr{color:var(--accent);font-weight:700}
+.rule .no-be{color:var(--muted)}
+.rule small{font-size:15px;color:var(--muted);line-height:1.5}
+.rule a{color:var(--accent)}
+
+.rule .rq{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(34px,9vw,48px);line-height:.95}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ab>div{display:grid;gap:4px;border-top:3px solid var(--line);padding-top:10px}
+.ab>div:last-child{border-color:var(--accent)}
+.ab b{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:28px;line-height:1}
+.ab>div:last-child b{color:var(--accent)}
+.ab span{font-size:15px}
+.ab i{font-style:normal;font-weight:600;color:var(--muted);font-size:15px}
+.vidline{color:var(--fg);font-weight:600;font-size:16px;text-decoration:none;border-bottom:1.5px solid var(--accent);justify-self:start;padding-bottom:2px}
+.vidline:hover,.vidline:focus-visible{color:var(--accent);outline:none}
+.vid{display:grid;gap:10px;text-decoration:none;background:#ECE9E2;color:#141414;padding:20px 18px}
+.vid .mono{color:#2F6EAD;font-weight:600}
+.vid .mono .min{color:#6A675F;font-weight:500}
+.vid .vt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,7.5vw,38px);line-height:1.05}
+.vid .vd{font-size:15px;line-height:1.5;color:#3A3833;max-width:34em}
+.vid .vgo{justify-self:start;background:#111111;color:#85B7EB;font-weight:600;font-size:15px;padding:10px 16px;margin-top:4px}
+.vid:hover .vgo,.vid:focus-visible .vgo{color:#F2F0EC}
+.vid:focus-visible{outline:2px solid #85B7EB;outline-offset:3px}
+
+#list{padding-top:40px}
+/* навигация */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#111111;border-bottom:1px solid #34373D}
+.nav .in{display:flex;gap:6px;padding-block:10px;overflow-x:auto;scrollbar-width:none}
+.nav .in::-webkit-scrollbar{display:none}
+.nav a{flex:none;font-family:var(--display);font-weight:800;font-size:20px;text-decoration:none;color:#F2F0EC;border:1.5px solid #34373D;height:40px;display:grid;place-items:center;padding:0 14px;text-transform:uppercase}
+.nav a:hover,.nav a:focus-visible{border-color:#85B7EB;color:#85B7EB;outline:none}
+
+/* список */
+.side{display:grid;gap:14px;padding-top:12px}
+.side+.side{padding-top:44px}
+.side>h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(34px,9vw,48px);line-height:1.02;border-bottom:3px solid var(--fg);padding-bottom:12px}
+.side>h3 .hl{display:block}
+.sub{display:grid;gap:6px;padding-top:14px}
+.sub h4{margin:0;font-size:17px;font-weight:600}
+.sub>p{font-size:15px;color:var(--muted)}
+.list{display:grid;border-top:1px solid var(--line);margin-top:6px}
+.item{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.item>div{display:grid;gap:1px;min-width:0}
+.item .en{font-size:20px;line-height:1.3}
+.item .ru{font-size:15px}
+.item .note{font-size:14px;color:var(--muted);margin-top:3px;line-height:1.45}
+.item .note b{color:var(--fg);font-weight:600}
+.item .km{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ok);white-space:nowrap}
+.say{width:36px;height:36px;flex:none;border:1.5px solid var(--line);background:transparent;color:var(--fg);display:grid;place-items:center;cursor:pointer;padding:0}
+.say:hover,.say:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.say.on{border-color:var(--accent);color:var(--accent)}
+.say svg{width:18px;height:18px}
+.nosound .say{display:none}
+.nosound .item{grid-template-columns:1fr}
+
+/* карточки */
+.ctl{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:6px}
+.chip{font-weight:600;font-size:15px;color:var(--fg);background:transparent;border:1.5px solid var(--fg);padding:7px 12px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--btn-bg);border-color:var(--btn-bg);color:var(--btn-fg)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.progress{display:grid;gap:8px}
+.bar{height:6px;background:var(--surface-2)}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+.card{width:100%;min-height:200px;color:var(--fg);text-align:left;background:var(--surface);border:1.5px solid var(--fg);padding:22px 18px;cursor:pointer;display:grid;gap:14px;align-content:start}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card .front{font-family:var(--display);font-weight:800;font-size:clamp(32px,8vw,44px);line-height:1.08;text-transform:uppercase}
+.card .back{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:14px}
+.card .back .en{font-family:var(--display);font-weight:800;font-size:clamp(32px,8vw,44px);line-height:1.08;text-transform:uppercase}
+.card .why{font-size:15px;color:var(--muted);line-height:1.5}
+.card .hint{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{font-weight:600;font-size:15px;padding:10px 16px;cursor:pointer;border:1.5px solid var(--fg);background:transparent;color:var(--fg)}
+.btn.primary{background:var(--btn-bg);border-color:var(--btn-bg);color:var(--btn-fg)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{background:var(--surface);border:1.5px solid var(--fg);padding:22px 18px;display:grid;gap:12px}
+
+/* тест */
+.quiz{background:var(--surface);padding:22px 18px 24px;display:grid;gap:20px}
+.quiz>*{min-width:0}
+.qru{font-size:16px;color:var(--muted)}
+.qen{font-family:var(--display);font-weight:800;font-size:clamp(34px,9vw,52px);line-height:1.08;text-transform:uppercase}
+.qen.struck{color:var(--muted);text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--bad)}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ans button{font-weight:600;font-size:17px;padding:14px 10px;cursor:pointer;border:1.5px solid var(--line);background:transparent;color:var(--fg)}
+.ans button:hover{border-color:var(--fg)}
+.ans button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ans button.picked-ok{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.ans button.picked-no{border-color:var(--bad);color:var(--bad)}
+.ans button[disabled]{cursor:default}
+.fb{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:14px}
+.fbl{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.fb.ok .fbl{color:var(--ok)} .fb.no .fbl{color:var(--bad)}
+.fb .right{font-family:var(--display);font-weight:800;font-size:28px;text-transform:uppercase;line-height:1.08}
+.fb p{font-size:15px;line-height:1.5;color:var(--muted)}
+.score{font-family:var(--display);font-weight:900;font-size:clamp(64px,18vw,110px);line-height:.85}
+.score span{color:var(--accent)}
+.misses{display:grid;border-top:1px solid var(--line)}
+.misses div{display:grid;gap:1px;padding:10px 0;border-bottom:1px solid var(--line)}
+.misses .en{font-size:18px}
+.misses .ru{font-size:14px}
+
+/* финал */
+.cta{background:#85B7EB;color:#0D1824;padding-block:56px 64px}
+.cta .in{display:grid;gap:14px}
+.cta h3{font-size:clamp(38px,10vw,56px)}
+.cta p{max-width:32em}
+.cta a{color:inherit;font-weight:600}
+
+@media (max-width:420px){.ans{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+<div id="app">
+  <div class="in">
+    <div class="top">
+      <a class="mono toplink" href="https://t.me/BezUchebnika" target="_blank" rel="noopener">BezUchebnika ↗</a>
+    </div>
+    <header class="hero">
+      <h1 class="d">Действие<span class="hl">или состояние</span></h1>
+      <p class="lead">42 фразы, в которых чаще всего ошибаются с am, is, are.</p>
+      <a class="vid" data-video href="#" target="_blank" rel="noopener">
+        <span class="mono">Сначала посмотрите видео <span class="min">· 9 минут</span></span>
+        <span class="vt">ФОРМУЛА, без которой английский не работает</span>
+        <span class="vd">Объясняю, откуда берётся ошибка I am agree, когда to be нужен, а когда лишний, и даю одно правило, которое помогает не ошибаться в таких фразах.</span>
+        <span class="vgo">Смотреть на YouTube ↗</span>
+      </a>
+    </header>
+  </div>
+
+  <nav class="nav" aria-label="Разделы"><div class="in"><a href="#list">Список</a><a href="#test">Тест</a></div></nav>
+
+  <section class="floor" id="list">
+    <div class="in">
+      <div class="fhead"><h2 class="d">Список</h2><p>Перед am, is, are спросите себя: здесь есть действие? Если есть, to be не нужен. Если нет, без to be никак.</p></div>
+      <div id="groups"></div>
+    </div>
+  </section>
+
+
+  <section class="floor light" id="test">
+    <div class="in">
+      <div class="fhead"><h2 class="d">Тест</h2><p>12 фраз. Правильно или есть ошибка?</p></div>
+      <div class="quiz" id="quiz" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="in">
+      <h3 class="d">Бесплатный чекап по временам</h3>
+      <p>To be, это одна из пяти тем, на которых чаще всего ломается речь. Чекап покажет, где ваше слабое место. Он и другие тренажёры бесплатные, забрать их можно в телеграм-канале BezUchebnika.</p>
+      <p><a href="https://t.me/BezUchebnika/155" target="_blank" rel="noopener">Как получить чекап и тренажёры ↗</a></p>
+    </div>
+  </section>
+</div>
+
+<script>
+/* Ссылка на видео: вставить, когда видео выйдет. Пока пусто, ссылки на видео скрыты. */
+const VIDEO = 'https://youtu.be/0dqu2mOWJGo';
+
+/* Озвучка: позже сюда можно положить записи Артёма, {id: 'audio/id.mp3'} */
+const AUDIO = {};
+[['a',15],['b',5],['c',18],['d',4]].forEach(([g,n])=>{for(let i=0;i<n;i++) AUDIO[g+i]='audio/'+g+i+'.mp3';});
+
+const G = [
+  {id:'a', label:'To be не нужен', title:'Звучит как состояние, а это глагол',
+   text:'По-русски похоже на состояние, а в английском здесь глагол.',
+   why:k=>`${k}, это глагол. Место глагола занято, to be не нужен.`,
+   items:[
+    ['I agree','Я согласен','I am agree','agree'],
+    ['I like it','Мне нравится','I am like it','like'],
+    ['I need help','Мне нужна помощь','I am need help','need'],
+    ['I understand','Я понимаю','I am understand','understand'],
+    ['I miss you','Я скучаю по тебе',"I'm miss you",'miss'],
+    ['It depends','Зависит','It is depend','depends'],
+    ["I don't mind",'Я не против','I am not mind','mind'],
+    ["I don't care",'Мне всё равно','I am not care','care'],
+    ["It doesn't matter",'Неважно','It is not matter','matter'],
+    ['It suits you','Тебе идёт','It is suit you','suits'],
+    ['It seems easy','Вроде бы несложно','It is seems easy','seems'],
+    ['You look great','Отлично выглядишь','You are look great','look'],
+    ['How much does it cost?','Сколько это стоит?','How much is it cost?','cost'],
+    ['My head hurts','Болит голова','My head is hurt','hurts'],
+    ['It works for me','Мне подходит','It is work for me','works']
+   ]},
+  {id:'b', label:'To be не нужен', title:'Обычные действия',
+   text:'Живу, работаю, ходил, это действия. Am и was здесь не нужны.',
+   why:k=>`${k}, это действие. To be здесь не нужен.`,
+   items:[
+    ['I live in Madrid','Я живу в Мадриде','I am live in Madrid','live'],
+    ['I work as a teacher','Я работаю учителем','I am work as a teacher','work'],
+    ['I have a car','У меня есть машина','I am have a car','have'],
+    ['I went to the movies','Я ходил в кино','I was go to the movies','went'],
+    ['I forgot my keys','Я забыл ключи','I was forgot my keys','forgot']
+   ]},
+  {id:'c', label:'To be нужен', title:'Похоже на действие, а это состояние',
+   text:'Боюсь, опаздываю, злюсь звучат как глаголы, но никто ничего не делает.',
+   why:k=>`${k}, это состояние, действия нет. Место глагола занимает to be.`,
+   items:[
+    ["I'm afraid of dogs",'Я боюсь собак','I afraid of dogs',"'m",'afraid'],
+    ["I'm late",'Я опаздываю','I late',"'m",'late'],
+    ["I'm angry",'Я злюсь','I angry',"'m",'angry'],
+    ["I'm worried",'Я волнуюсь','I am worry',"'m",'worried','Можно сказать и <b>I worry</b>, это тоже правильно. А I am worry, ошибка.'],
+    ["I'm interested in art",'Я интересуюсь искусством','I interested in art',"'m",'interested','<b>I\'m interested</b>, мне интересно. <b>It\'s interesting</b>, это интересно.'],
+    ["I'm proud of you",'Я горжусь тобой','I proud of you',"'m",'proud'],
+    ["I'm bored",'Мне скучно',"I'm boring","'m",'bored','<b>I\'m bored</b>, мне скучно. <b>I\'m boring</b>, я скучный.','Bored, мне скучно. Boring, это «я скучный».'],
+    ["I'm cold",'Мне холодно','I cold',"'m",'cold'],
+    ["I'm hungry",'Я хочу есть','I hungry',"'m",'hungry'],
+    ["I'm sick",'Я болею','I sick',"'m",'sick'],
+    ["I'm sorry",'Мне жаль','I sorry',"'m",'sorry'],
+    ["You're right",'Ты прав','You right',"'re",'right'],
+    ["I'm good at it",'У меня это хорошо получается','I good at it',"'m",'good'],
+    ["I'm 30",'Мне 30 лет','I have 30 years',"'m",'30','','Возраст говорят через to be: I\'m 30.'],
+    ["I'm sure",'Я уверен','I sure',"'m",'sure'],
+    ["I'm tired",'Я устал','I tired',"'m",'tired'],
+    ["I'm busy",'Я занят','I busy',"'m",'busy'],
+    ["I'm married",'Я женат, я замужем','I am marry',"'m",'married','','Married, это состояние, «женат». Нужен to be и форма married.']
+   ]},
+  {id:'d', label:'To be нужен', title:'Фразы без «я»',
+   text:'По-русски просто «далеко». В английском нужен кто-то в начале: it.',
+   why:()=>`В английском у фразы всегда есть подлежащее. Здесь это It.`,
+   items:[
+    ["It's far",'Далеко','Is far',"'s",'far'],
+    ["It's important",'Это важно','Is important',"'s",'important'],
+    ["It's too expensive",'Слишком дорого','Is too expensive',"'s",'expensive'],
+    ["It's OK",'Всё нормально','Is OK',"'s",'OK']
+   ]}
+];
+
+
+const SIDES = [
+  {title:'To be<span class="hl">не нужен</span>', groups:['a','b']},
+  {title:'Без to be<span class="hl">никак</span>', groups:['c','d']}
+];
+
+const ALL = [];
+G.forEach(g=>g.items.forEach((r,i)=>{
+  const it = {id:g.id+i, g, en:r[0], ru:r[1], err:r[2], key:r[3]};
+  if(g.id==='c'||g.id==='d'){ it.word=r[4]; it.note=r[5]||''; it.whyOwn=r[6]||''; }
+  else { it.word=r[3]; }
+  it.why = it.whyOwn || g.why(cap(it.word));
+  ALL.push(it);
+}));
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function hl(it){
+  const e=esc(it.en), k=esc(it.key);
+  if(k.charAt(0)==="'"){ const i=e.indexOf(k); return i<0?e:e.slice(0,i)+'<span class="hl">'+k+'</span>'+e.slice(i+k.length); }
+  const re = new RegExp("(^|[^A-Za-z])("+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+")(?![A-Za-z])");
+  return e.replace(re,(m,a,b)=>a+'<span class="hl">'+b+'</span>');
+}
+
+/* прогресс хранится только в этом браузере */
+const KEY='bu-be-known-v1';
+let known = new Set();
+try{ known = new Set(JSON.parse(localStorage.getItem(KEY)||'[]')); }catch(e){}
+function saveKnown(){ try{ localStorage.setItem(KEY, JSON.stringify([...known])); }catch(e){} }
+
+/* озвучка */
+const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+let voice=null;
+function pickVoice(){
+  if(!canSpeak) return;
+  const vs = speechSynthesis.getVoices();
+  const pref = ['Samantha','Google US English','Microsoft Aria','Microsoft Jenny','Alex','Aaron'];
+  voice = pref.map(n=>vs.find(v=>v.name.indexOf(n)===0)).find(Boolean)
+       || vs.find(v=>v.lang==='en-US') || vs.find(v=>/^en/i.test(v.lang)) || null;
+}
+let audioEl=null;
+function speak(it, btn){
+  if(AUDIO[it.id]){
+    try{
+      if(audioEl) audioEl.pause();
+      audioEl = getClip(it.id); try{ audioEl.currentTime=0; }catch(e){}
+      if(btn){ btn.classList.add('on'); audioEl.onended=()=>btn.classList.remove('on'); }
+      const p = audioEl.play();
+      if(p && p.catch) p.catch(()=>{ if(btn) btn.classList.remove('on'); tts(it,btn); });
+    }catch(e){ tts(it,btn); }
+    return;
+  }
+  tts(it,btn);
+}
+const CLIPS={};
+function getClip(id){ if(!CLIPS[id]){ const a=new Audio(AUDIO[id]); a.preload='auto'; CLIPS[id]=a; } return CLIPS[id]; }
+window.addEventListener('load',()=>{ let k=Object.keys(AUDIO), i=0; (function next(){ if(i<k.length){ getClip(k[i++]); setTimeout(next,60); } })(); });
+function tts(it, btn){
+  if(!canSpeak) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(it.en);
+  u.lang='en-US'; u.rate=.9; if(voice) u.voice=voice;
+  if(btn){ btn.classList.add('on'); u.onend=u.onerror=()=>btn.classList.remove('on'); }
+  speechSynthesis.speak(u);
+}
+if(canSpeak){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+else if(!Object.keys(AUDIO).length) document.getElementById('app').classList.add('nosound');
+
+const ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke-linecap="round"/></svg>';
+
+/* 1. список */
+function renderList(){
+  const box=document.getElementById('groups'); box.innerHTML='';
+  SIDES.forEach(s=>{
+    const side=document.createElement('div'); side.className='side';
+    side.innerHTML=`<h3>${s.title}</h3>`;
+    s.groups.forEach(gid=>{
+      const g=G.find(x=>x.id===gid);
+      const sub=document.createElement('div'); sub.className='sub';
+      sub.innerHTML=`<h4>${esc(g.title)}</h4><p>${esc(g.text)}</p><div class="list"></div>`;
+      const list=sub.querySelector('.list');
+      ALL.filter(it=>it.g===g).forEach(it=>{
+        const row=document.createElement('div'); row.className='item';
+        row.innerHTML=`<button class="say" aria-label="Послушать: ${esc(it.en)}">${ICON}</button>
+          <div><span class="en">${hl(it)}</span><span class="ru">${esc(it.ru)}</span>${it.note?`<span class="note">${it.note}</span>`:''}</div>
+`;
+        row.querySelector('.say').onclick=e=>speak(it,e.currentTarget);
+        list.appendChild(row);
+      });
+      side.appendChild(sub);
+    });
+    box.appendChild(side);
+  });
+}
+
+/* 2. карточки */
+const FILTERS=[['all','Все'],['new','Не выучено']];
+let filter=known.size?'new':'all', deck=[], open=false;
+function pool(){ return filter==='all' ? ALL.slice() : ALL.filter(it=>!known.has(it.id)); }
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function renderFilters(){
+  const f=document.getElementById('filters'); f.innerHTML='';
+  FILTERS.forEach(([k,t])=>{
+    const b=document.createElement('button'); b.className='chip'; b.textContent=t;
+    b.setAttribute('aria-pressed', String(k===filter));
+    b.onclick=()=>{filter=k; ALL.forEach(x=>x.rep=false); deck=shuffle(pool()); open=false; renderFilters(); renderDeck();};
+    f.appendChild(b);
+  });
+}
+function renderProgress(){
+  const n=known.size, t=ALL.length;
+  document.getElementById('pcount').textContent=`Выучено ${n} из ${t}`;
+  document.getElementById('pbar').style.width=(n/t*100)+'%';
+}
+function renderDeck(){
+  renderProgress();
+  const d=document.getElementById('deck');
+  if(filter==='new') deck=deck.filter(it=>!known.has(it.id));
+  if(!deck.length){
+    d.innerHTML=`<div class="empty"><h3 class="d" style="font-size:36px">${filter==='new'?'Все фразы выучены':'Карточки закончились'}</h3>
+      <div class="row"><button class="btn primary" id="again">Ещё раз</button>${known.size?'<button class="btn" id="reset">Сбросить прогресс</button>':''}</div></div>`;
+    d.querySelector('#again').onclick=()=>{deck=shuffle(pool()); renderDeck();};
+    const r=d.querySelector('#reset');
+    if(r) r.onclick=()=>{known.clear(); saveKnown(); deck=shuffle(pool()); renderList(); renderDeck();};
+    return;
+  }
+  const it=deck[0];
+  d.innerHTML=`<button class="card" id="card" aria-label="Карточка. Нажмите, чтобы увидеть ответ">
+      ${it.rep?'<span class="hint">Повтор</span>':''}<span class="front">${esc(it.ru)}</span>
+      ${open?`<span class="back"><span class="en">${hl(it)}</span><span class="why">${esc(it.why)}</span></span>`:'<span class="hint">Нажмите, чтобы проверить</span>'}
+    </button>
+    <div class="row" style="margin-top:10px">
+      ${open?`<button class="btn primary" id="know">Знаю</button><button class="btn" id="later">Повторить позже</button><button class="say" id="cs" aria-label="Послушать">${ICON}</button>`:''}
+      <span class="mono" style="margin-left:auto">Осталось ${deck.length}</span>
+    </div>`;
+  d.querySelector('#card').onclick=()=>{ if(!open){open=true; renderDeck();} speak(it, document.getElementById('cs')); };
+  if(open){
+    d.querySelector('#know').onclick=()=>{known.add(it.id); saveKnown(); deck.shift(); open=false; renderList(); renderDeck();};
+    d.querySelector('#later').onclick=()=>{it.rep=true; deck.push(deck.shift()); open=false; renderDeck();};
+    d.querySelector('#cs').onclick=e=>speak(it,e.currentTarget);
+  }
+}
+
+/* 3. тест */
+let Q=[], qi=0, score=0, misses=[], answered=false;
+function newQuiz(items){
+  const src = items && items.length ? items : shuffle(ALL).slice(0,12);
+  Q = shuffle(src).map(it=>({it, wrong:Math.random()<.5}));
+  qi=0; score=0; misses=[]; answered=false; renderQuiz();
+}
+function renderQuiz(){
+  const box=document.getElementById('quiz');
+  if(qi>=Q.length){
+    const n=Q.length;
+    box.innerHTML=`<span class="mono">Результат</span>
+      <div class="score">${score}<span>/${n}</span></div>
+      <p>${score===n?'Без единой ошибки. Правило у вас уже работает.':score>=n*.75?'Хороший результат. Посмотрите фразы, где была ошибка.':'Посмотрите эти фразы в списке и попробуйте ещё раз.'}</p>
+      ${misses.length?`<div class="misses">${misses.map(it=>`<div><span class="en">${esc(it.en)}</span><span class="ru">${esc(it.ru)}</span></div>`).join('')}</div>`:''}
+      <div class="row">${misses.length?'<button class="btn primary" id="rep">Повторить мои ошибки</button>':''}<button class="btn${misses.length?'':' primary'}" id="new">Новый тест</button></div>`;
+    const rep=box.querySelector('#rep'); const m=misses.slice();
+    if(rep) rep.onclick=()=>newQuiz(m);
+    box.querySelector('#new').onclick=()=>newQuiz();
+    return;
+  }
+  const {it,wrong}=Q[qi];
+  const shown = wrong ? it.err : it.en;
+  box.innerHTML=`<span class="mono">${qi+1} из ${Q.length}</span>
+    <div style="display:grid;gap:8px"><span class="qru">${esc(it.ru)}</span><span class="qen" id="qen">${esc(shown)}</span></div>
+    <div class="ans"><button id="aok">Правильно</button><button id="ano">Есть ошибка</button></div>
+    <div id="fbx"></div>`;
+  const pick=(saysWrong,btn)=>{
+    if(answered) return; answered=true;
+    const right = saysWrong===wrong;
+    if(right) score++; else misses.push(it);
+    btn.classList.add(right?'picked-ok':'picked-no');
+    box.querySelectorAll('.ans button').forEach(b=>b.disabled=true);
+    if(wrong) document.getElementById('qen').classList.add('struck');
+    const fb=document.getElementById('fbx');
+    fb.className='fb '+(right?'ok':'no');
+    fb.innerHTML=`<span class="fbl">${right?'Верно':'Не совсем'}${wrong?', здесь ошибка':', фраза правильная'}</span>
+      ${wrong?`<span class="right">${hl(it)}</span>`:''}
+      <p>${esc(it.why)}</p>
+      <div class="row" style="margin-top:6px"><button class="btn primary" id="next">${qi+1<Q.length?'Дальше':'Результат'}</button></div>`;
+    const nx=document.getElementById('next'); nx.focus({preventScroll:true});
+    nx.onclick=()=>{qi++; answered=false; renderQuiz();};
+  };
+  box.querySelector('#aok').onclick=e=>pick(false,e.currentTarget);
+  box.querySelector('#ano').onclick=e=>pick(true,e.currentTarget);
+}
+
+/* ссылки на видео */
+document.querySelectorAll('[data-video]').forEach(a=>{
+  if(!VIDEO){ a.hidden=true; return; }
+  const t=a.getAttribute('data-t');
+  a.href = t ? VIDEO+(VIDEO.indexOf('?')>-1?'&':'?')+'t='+t : VIDEO;
+});
+
+renderList(); newQuiz();
+</script>
+
+
+<script data-goatcounter="https://bezuchebnika.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
