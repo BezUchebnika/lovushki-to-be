@@ -308,7 +308,7 @@ try{ known = new Set(JSON.parse(localStorage.getItem(KEY)||'[]')); }catch(e){}
 function saveKnown(){ try{ localStorage.setItem(KEY, JSON.stringify([...known])); }catch(e){} }
 
 /* озвучка */
-const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const canSpeak = false; // компьютерная озвучка отключена, только записи Артёма
 let voice=null;
 function pickVoice(){
   if(!canSpeak) return;
